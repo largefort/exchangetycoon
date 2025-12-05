@@ -1,0 +1,183 @@
+/* Desktop/PC optimizations */
+@media (min-width: 768px) {
+  #app {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  #header {
+    padding: 16px 24px 12px;
+  }
+
+  .header-top {
+    margin-bottom: 12px;
+  }
+
+  .value {
+    font-size: 24px;
+  }
+
+  .label {
+    font-size: 10px;
+  }
+
+  .level-badge {
+    width: 52px;
+    height: 52px;
+  }
+
+  .level-num {
+    font-size: 22px;
+  }
+
+  .xp-bar-container {
+    height: 6px;
+  }
+
+  .xp-text {
+    top: 8px;
+    font-size: 10px;
+  }
+
+  #main-content {
+    flex-direction: row;
+    gap: 16px;
+    padding: 0 16px 16px;
+  }
+
+  #left-panel {
+    flex: 2;
+    min-width: 0;
+  }
+
+  #ticker-container {
+    margin-bottom: 16px;
+  }
+
+  .ticker-label {
+    font-size: 11px;
+    padding: 16px 20px 10px;
+  }
+
+  .ticker-item {
+    padding: 14px 24px;
+    min-width: 140px;
+  }
+
+  .ticker-symbol {
+    font-size: 15px;
+  }
+
+  .ticker-price {
+    font-size: 17px;
+  }
+
+  .ticker-change {
+    font-size: 12px;
+  }
+
+  #chart-container {
+    margin-bottom: 0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .chart-select {
+    padding: 10px 16px;
+    font-size: 13px;
+    padding-right: 36px;
+  }
+
+  #trade-panel {
+    position: relative;
+    flex: 1;
+    max-width: 450px;
+    transform: none;
+    max-height: none;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .panel-handle {
+    display: none;
+  }
+
+  .tab-nav {
+    padding: 0 12px;
+  }
+
+  .tab {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .tab-icon {
+    font-size: 18px;
+  }
+
+  .tab-content {
+    padding: 16px;
+  }
+
+  .stock-card {
+    padding: 14px;
+    margin-bottom: 10px;
+  }
+
+  .stock-symbol {
+    font-size: 16px;
+  }
+
+  .stock-price {
+    font-size: 16px;
+  }
+
+  .stock-change {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .stock-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .stock-btn:hover:not(:disabled) {
+    background: rgba(59, 130, 246, 0.25);
+    border-color: rgba(59, 130, 246, 0.4);
+  }
+
+  .stock-btn.sell:hover:not(:disabled) {
+    background: rgba(239, 68, 68, 0.25);
+    border-color: rgba(239, 68, 68, 0.4);
+  }
+
+  .empty-state {
+    padding: 60px 20px;
+    font-size: 14px;
+  }
+
+  .qty-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .qty-btn:active {
+    transform: scale(0.92);
+  }
+}
+
+@media (min-width: 1024px) {
+  #left-panel {
+    flex: 2.5;
+  }
+
+  #trade-panel {
+    max-width: 500px;
+  }
+}
+
